@@ -1,0 +1,5 @@
+model,threshold,roc_auc,pr_auc,recall,precision,flagged_pct
+Logistic Regression,0.5,0.674,0.22,0.564,0.189,34.3
+XGBoost (0.5),0.5,0.68,0.232,0.589,0.19,35.6
+XGBoost (tuned),0.493,0.68,0.232,0.607,0.186,37.6
+"Neural network (MLP, tuned)",0.112,0.671,0.227,0.593,0.178,38.4
